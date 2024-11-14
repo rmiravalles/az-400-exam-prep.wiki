@@ -1,0 +1,21 @@
+This is the famous definition of DevOps, coined by Donovan Brown:
+
+> DevOps is the union of people, processes and products to enable continuous delivery of value to customers.
+
+The contraction of "Dev" and "Ops" refers to replacing siloed Development and Operations. The idea is to create multidisciplinary teams that work together with shared and efficient practices and tools.
+
+- Agile planning
+- Continuous integration
+- Continuous delivery
+- Monitoring
+
+DevOps helps companies experiment with ways to increase customer adoption and satisfaction. It can lead to better organizational performance, and often to higher profitability and market share.
+
+DevOps metrics:
+
+- Deploy more frequently
+- Reduce lead time from commit to deploy
+- Reduce change failure rate
+- Recover from incidents more quickly
+
+> **DevOps is a constant journey.**
