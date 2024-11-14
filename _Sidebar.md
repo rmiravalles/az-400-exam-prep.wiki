@@ -1,4 +1,4 @@
 * [Home page](Home)
-* Some basic concepts
-  * [What is DevOps?](What is DevOps?)
+* Some introductory concepts
+  * [What is DevOps?](What-is-DevOps%3F)
   * [What is Azure DevOps?](What-is-Azure-DevOps%3F)
