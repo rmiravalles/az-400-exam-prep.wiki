@@ -21,6 +21,32 @@ Git is a distributed version control system that is widely used in the software 
 
 To work with Git locally, you need to have Git installed on your machine. You can download Git from the official website (https://git-scm.com/). Once Git is installed, you can use the `git` command-line tool to interact with Git repositories.
 
+### Git hooks
+
+Git hooks are scripts that are executed automatically in response to certain events in Git. Git hooks can be used to enforce code quality, run tests, and automate tasks related to source control. Git provides several types of hooks, such as pre-commit, post-commit, pre-push, and post-merge hooks.
+
+Git hooks can be any executable script or program that is placed in the `.git/hooks` directory of a Git repository. Git hooks are useful for automating repetitive tasks, enforcing coding standards, and integrating Git with other tools and services.
+
+Git hook events include:
+
+- **pre-commit**: This hook is run before a commit is created. It can be used to enforce coding standards, run tests, or perform other checks before code is committed.
+- **post-commit**: This hook is run after a commit is created. It can be used to send notifications, update documentation, or perform other tasks after code is committed.
+- **applypatch-msg**: This hook is run when a patch is applied to the codebase. It can be used to modify commit messages or perform other actions when patches are applied.
+- **pre-applypatch**: This hook is run before a patch is applied to the codebase. It can be used to enforce policies, validate patches, or perform other checks before patches are applied.
+- **post-applypatch**: This hook is run after a patch is applied to the codebase. It can be used to send notifications, update documentation, or perform other tasks after patches are applied.
+- **pre-rebase**: This hook is run before a rebase operation is performed. It can be used to enforce policies, validate changes, or perform other checks before rebasing.
+- **post-rewrite**: This hook is run after a commit is rewritten. It can be used to update references, send notifications, or perform other tasks after commits are rewritten.
+- **prepare-commit-msg**: This hook is run before a commit message is created. It can be used to modify commit messages, add metadata, or perform other actions when commit messages are created.
+- **commit-msg**: This hook is run after a commit message is created. It can be used to enforce policies, validate commit messages, or perform other checks after commit messages are created.
+- **post-merge**: This hook is run after a merge operation is performed. It can be used to update references, send notifications, or perform other tasks after merges.
+- **post-checkout**: This hook is run after a checkout operation is performed. It can be used to update references, send notifications, or perform other tasks after checkouts.
+- **pre-push**: This hook is run before a push operation is performed. It can be used to enforce policies, validate changes, or perform other checks before pushing changes.
+- **pre-auto-gc**: This hook is run before an automatic garbage collection operation is performed. It can be used to perform cleanup tasks, optimize the repository, or perform other actions before garbage collection.
+- **pre-receive**: This hook is run before a receive operation is performed. It can be used to enforce policies, validate changes, or perform other checks before receiving changes.
+- **update**: This hook is run when a reference is updated. It can be used to enforce policies, validate changes, or perform other checks when references are updated.
+- **post-receive**: This hook is run after a receive operation is performed. It can be used to update references, send notifications, or perform other tasks after receiving changes.
+- **post-update**: This hook is run after a reference is updated. It can be used to update references, send notifications, or perform other tasks after references are updated.
+
 ## GitHub
 
 GitHub is a web-based platform that uses Git for source control. It is a place where developers can store their code and collaborate with others. GitHub is widely used in the software development community and is a valuable tool for managing and sharing code.
