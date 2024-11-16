@@ -7,7 +7,7 @@
 * Design and implement a source control strategy
   * [Source Control with Git and GitHub](Source-control-with-Git-and-GitHub)
   * [Branch strategies and workflows](Branch-strategies-and-workflows)
-  * [Managing and configuring repositories](Managing_configuring_repos)
+  * [Managing and configuring repositories](Managing-and-configuring-repos)
 * Design and implement build and release pipelines
 * Develop a security and compliance plan
 * Implement an instrumentation strategy
