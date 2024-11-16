@@ -1,5 +1,5 @@
 * [Home page](Home)
-* [Skills measured](Skills_measured)
+* [Skills measured](Skills-measured)
 * Some introductory concepts
   * [What is DevOps?](What-is-DevOps%3F)
   * [What is Azure DevOps?](What-is-Azure-DevOps%3F)
