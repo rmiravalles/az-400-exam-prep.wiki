@@ -5,7 +5,7 @@
   * [What is Azure DevOps?](What-is-Azure-DevOps%3F)
 * Design and implement processes and communications
 * Design and implement a source control strategy
-  * [Source Control with Git and GitHub](Git_GitHub_Source_Control)
+  * [Source Control with Git and GitHub](Source-control-with-Git-and-GitHub)
   * [Branch strategies and workflows](Branch_Strategies_Workflows)
   * [Managing and configuring repositories](Managing_configuring_repos)
 * Design and implement build and release pipelines
