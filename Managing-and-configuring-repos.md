@@ -22,7 +22,7 @@ Some teams will post changelogs in a public location, such as a project website,
 
 ## Scalar and cross-repository sharing
 
-### Scalar?
+### Scalar
 
 Scalar is a Git client that improves the performance of large repositories by optimizing the way Git stores and retrieves data. It is designed to work with repositories that contain a large number of files, commits, or branches, and can significantly reduce the time it takes to clone, fetch, and checkout code.
 
