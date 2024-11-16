@@ -3,10 +3,11 @@
 * Some introductory concepts
   * [What is DevOps?](What-is-DevOps%3F)
   * [What is Azure DevOps?](What-is-Azure-DevOps%3F)
-  * [Git, GitHub, and Source Control](Git_GitHub_Source_Control)
 * Design and implement processes and communications
 * Design and implement a source control strategy
+  * [Source Control with Git and GitHub](Git_GitHub_Source_Control)
+  * [Branch strategies and workflows](Branch_Strategies_Workflows)
+  * [Managing and configuring repositories](Managing_configuring_repos)
 * Design and implement build and release pipelines
 * Develop a security and compliance plan
 * Implement an instrumentation strategy
-
