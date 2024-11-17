@@ -8,6 +8,9 @@
   * [Source Control with Git and GitHub](Source-control-with-Git-and-GitHub)
   * [Branch strategies and workflows](Branch-strategies-and-workflows)
   * [Managing and configuring repositories](Managing-and-configuring-repos)
+  * [Technical debt](Technical-debt)
+  * [Code quality tools](Code-quality-tools)
+  * [GitHub Advanced Security](GitHub-Advanced-Security)
 * Design and implement build and release pipelines
 * Develop a security and compliance plan
 * Implement an instrumentation strategy
