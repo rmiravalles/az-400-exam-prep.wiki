@@ -12,6 +12,7 @@
 
 - [Azure DevOps: Zero to Hero Tutorial](https://learn.microsoft.com/en-us/shows/devops-lab/azure-devops-zero-to-hero-tutorial)
 - [John Savill's DevOps Master Class](https://www.youtube.com/playlist?list=PLlVtbbG169nFr8RzQ4GIxUEznpNR53ERq)
+- [AZ-400 Instructor-Led Training Series](https://learn.microsoft.com/en-us/shows/on-demand-instructor-led-training-series/az-400-module-1)
 
 ## Courses
 
