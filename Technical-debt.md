@@ -1,4 +1,4 @@
-# Technical debt?
+# Technical debt
 
 Technical debt is a concept in software development that refers to the cost of additional work created by choosing an easy or quick solution now instead of using a better approach that would take longer. This debt accumulates over time and can result in increased maintenance costs, reduced code quality, and slower development velocity.
 
