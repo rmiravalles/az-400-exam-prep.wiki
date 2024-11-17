@@ -15,7 +15,7 @@
 
 ## Courses
 
-- [Alan Rodrigues' AZ-400 Course](https://www.udemy.com/course/az-400-azure-devops/)
+- [Alan Rodrigues' AZ-400 Course](https://www.udemy.com/share/103Bw03@pOxjIc0b3cpgH61lzTHemwQXb8MoHFvdpnE9sBWLlDefTg_p_gYDLGyP1WxhGR6M/)
 
 ## Microsoft Learn
 
