@@ -6,6 +6,9 @@
   * [What is Azure DevOps?](What-is-Azure-DevOps%3F)
   * [Introduction to the application lifecycle](Application-lifecycle)
 * Design and implement processes and communications
+  * [Azure Boards](Azure-Boards)
+  * [GitHub Projects](GitHub-Projects)
+  * [GitHub Discussions](GitHub-Discussions)
 * Design and implement a source control strategy
   * [Source Control with Git and GitHub](Source-control-with-Git-and-GitHub)
   * [Branch strategies and workflows](Branch-strategies-and-workflows)
