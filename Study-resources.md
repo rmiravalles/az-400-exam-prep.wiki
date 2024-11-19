@@ -4,6 +4,7 @@
 
 - [Azure DevOps Labs](https://www.azuredevopslabs.com/)
 - [AZ-400 Labs and Demos](https://github.com/MicrosoftLearning/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions)
+- [DevOps Foundations](https://github.com/MicrosoftLearning/AZ-2008_DevOps_Foundations_Core_Principles_Practices)
 - [Azure DevOps Services Demos Generator](https://azuredevopsdemogenerator.azurewebsites.net/)
 - [Azure DevOps Workshop](https://github.com/mikepfeiffer/azure-devops-labs)
 - [Thomas Thornton's DevOps the Hard Way](https://github.com/thomast1906/DevOps-The-Hard-Way-Azure)
