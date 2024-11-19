@@ -4,6 +4,7 @@
 * Some introductory concepts
   * [What is DevOps?](What-is-DevOps%3F)
   * [What is Azure DevOps?](What-is-Azure-DevOps%3F)
+  * [Introduction to the application lifecycle](Application-lifecycle)
 * Design and implement processes and communications
 * Design and implement a source control strategy
   * [Source Control with Git and GitHub](Source-control-with-Git-and-GitHub)
@@ -15,3 +16,4 @@
 * Design and implement build and release pipelines
 * Develop a security and compliance plan
 * Implement an instrumentation strategy
+  * [Continuous monitoring](Continuous-monitoring)

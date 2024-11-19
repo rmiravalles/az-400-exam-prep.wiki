@@ -22,3 +22,4 @@
 
 - [AZ-400](https://learn.microsoft.com/en-us/credentials/certifications/exams/az-400/?ns-enrollment-type=Collection&ns-enrollment-id=mq36f5dnorpnq6)
 - [Study Guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-400?ns-enrollment-type=Collection&ns-enrollment-id=mq36f5dnorpnq6)
+- [DevOps Resource Center](https://learn.microsoft.com/en-us/devops/)
