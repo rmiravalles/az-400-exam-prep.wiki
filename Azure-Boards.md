@@ -19,6 +19,42 @@ There are several types of work items in Azure Boards:
 - **Test case**: A work item that represents a test case that needs
 - **User story**: A work item that represents a user story or requirement that needs to be implemented.
 
+## Boards
+
+Boards are visual representations of your work items. You can create boards to track the progress of your work, assign work items to team members, and visualize dependencies between work items. Boards can be customized to show different columns, swimlanes, and card styles based on your team's needs.
+
+## Backlogs
+
+Backlogs are lists of work items that need to be completed as part of a project. You can create backlogs to prioritize and plan your work, and track the progress of your team. Backlogs can be organized into different levels, such as features, epics, and user stories, to help you break down work into manageable chunks.
+
+## Sprints
+
+Sprints are time-boxed iterations in which work is completed. You can create sprints to plan and track the progress of your work, and set goals for what you want to accomplish in each sprint. Sprints can be organized into different iterations, and you can track the progress of your team using burndown charts and velocity reports.
+
+## Queries
+
+Queries are customizable filters that allow you to search for and sort work items based on different criteria. You can create queries to find work items that are assigned to you, that are in a specific state, or that meet other criteria. Queries can be saved and shared with your team, and used to create custom reports and dashboards.
+
 ## Delivery plans
 
 Delivery plans are a feature of Azure Boards that allow you to visualize and track work items across multiple teams and projects. You can create delivery plans to see how work items are progressing over time, and identify dependencies and potential bottlenecks in your project.
+
+## Analytics views
+
+Analytics views are customizable reports that allow you to visualize and analyze your team's performance. You can create analytics views to track key metrics, such as lead time, cycle time, and work item completion rates, and identify areas for improvement in your development process.
+
+## Connecting Azure Boards with GitHub
+
+You can connect Azure Boards with GitHub repositories to link GitHub commits, pull requests, branches, and issues to work items. This allows you to use GitHub for software development and Azure Boards to plan and track work, and provides visibility into the relationship between code changes and work items.
+
+### How to connect Azure Boards with GitHub
+
+To connect Azure Boards with GitHub, you need to:
+
+1. Create an Azure DevOps organization and project.
+2. Create a GitHub repository.
+3. Install the Azure Boards app in your GitHub repository.
+4. Configure the Azure Boards app to link GitHub commits, pull requests, branches, and issues to work items.
+5. Use Azure Boards to plan and track work, and visualize the relationship between code changes and work items.
+6. To authenticate with GitHub, you need to create a GitHub personal access token and use it to connect Azure Boards with GitHub.
+7. Alternatively, you can use your GitHub account to authenticate with Azure Boards and authorize the connection between the two services.

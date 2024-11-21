@@ -4,6 +4,7 @@
 * Some introductory concepts
   * [What is DevOps?](What-is-DevOps%3F)
   * [What is Azure DevOps?](What-is-Azure-DevOps%3F)
+  * [Lead time and cycle time](Lead-time-cycle-time)
   * [Introduction to the application lifecycle](Application-lifecycle)
 * Design and implement processes and communications
   * [Azure Boards](Azure-Boards)
