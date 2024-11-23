@@ -18,6 +18,8 @@
   * [Code quality tools](Code-quality-tools)
   * [GitHub Advanced Security](GitHub-Advanced-Security)
 * Design and implement build and release pipelines
+  * [Introduction to pipelines in DevOps](Introduction-to-pipelines-in-DevOps)
+  * [Azure Pipelines key terms](Azure-pipelines-key-terms)
 * Develop a security and compliance plan
 * Implement an instrumentation strategy
   * [Continuous monitoring](Continuous-monitoring)
