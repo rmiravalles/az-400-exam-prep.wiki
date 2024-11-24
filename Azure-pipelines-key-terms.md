@@ -43,3 +43,17 @@ A task is a single unit of work that is performed by an agent. Tasks are used to
 ### Trigger
 
 A trigger is an event that starts a pipeline run. Triggers can be manual, scheduled, or continuous. Manual triggers require a user to start the pipeline run, scheduled triggers start the pipeline run at a specific time, and continuous triggers start the pipeline run whenever there is a change to the code repository.
+
+## Azure Pipelines visual designer
+
+Azure Pipelines provides a visual designer that you can use to create and edit your pipelines. The visual designer allows you to define your pipeline using a graphical interface, rather than writing the YAML file by hand. You can use the visual designer to add tasks, configure triggers, and define variables for your pipeline. This is often referred to as the classic editor, or Classic Pipelines.
+
+![Azure Pipelines visual designer](https://learn.microsoft.com/en-us/training/wwl-azure/describe-pipelines-concurrency/media/flowchart-edit-code-94cc665f.png)
+
+## Azure Pipelines YAML
+
+Azure Pipelines also allows you to define your pipelines using YAML, which is a human-readable data serialization format. YAML pipelines are defined in a YAML file that is stored in your code repository. YAML pipelines provide a more flexible and powerful way to define your pipelines, and are often used for more complex scenarios.
+
+The ability to define pipelines using YAML helps you to manage your pipeline as code, which means that you can version control your pipeline definition, and track changes to your pipeline over time.
+
+> While there's a slightly higher learning curve to using YAML, it's now the recommended way to define your pipelines in Azure Pipelines.
