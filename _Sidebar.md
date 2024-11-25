@@ -20,6 +20,8 @@
 * Design and implement build and release pipelines
   * [Introduction to pipelines in DevOps](Introduction-to-pipelines-in-DevOps)
   * [Azure Pipelines key terms](Azure-pipelines-key-terms)
+  * [Integrate GitHub Repos with Azure Pipelines](Integrate-github-repos-azure-pipelines)
+  * [Release pipelines](Release-pipelines)
 * Develop a security and compliance plan
 * Implement an instrumentation strategy
   * [Continuous monitoring](Continuous-monitoring)

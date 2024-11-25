@@ -28,9 +28,13 @@ An artifact is a file or set of files that are produced by a job and can be used
 
 A build is the process of compiling source code into executable code. It represents one execution of a pipeline.
 
+> The build pipeline compiles, tests, and eventually produces an immutable package stored in a secure place (storage account, database, and so on).
+
 ### Release
 
 A release is the process of deploying code to a target environment, such as development, staging, or production. It represents one execution of a pipeline.
+
+> The release pipeline then uses a secure connection to this secured place to get the build artifact and do extra actions to deploy it to an environment.
 
 ### Stage
 
