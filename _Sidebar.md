@@ -23,6 +23,7 @@
   * [Integrate GitHub Repos with Azure Pipelines](Integrate-github-repos-azure-pipelines)
   * [Release pipelines](Release-pipelines)
   * [Release recommendations](Release-recommendations)
+  * [Provision and test environments](Provision-test-environments)
 * Develop a security and compliance plan
 * Implement an instrumentation strategy
   * [Continuous monitoring](Continuous-monitoring)
