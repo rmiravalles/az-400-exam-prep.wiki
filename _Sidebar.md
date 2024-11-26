@@ -22,6 +22,7 @@
   * [Azure Pipelines key terms](Azure-pipelines-key-terms)
   * [Integrate GitHub Repos with Azure Pipelines](Integrate-github-repos-azure-pipelines)
   * [Release pipelines](Release-pipelines)
+  * [Release recommendations](Release-recommendations)
 * Develop a security and compliance plan
 * Implement an instrumentation strategy
   * [Continuous monitoring](Continuous-monitoring)
