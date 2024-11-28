@@ -21,6 +21,7 @@
   * [Introduction to pipelines in DevOps](Introduction-to-pipelines-in-DevOps)
   * [Azure Pipelines key terms](Azure-pipelines-key-terms)
   * [Integrate GitHub Repos with Azure Pipelines](Integrate-github-repos-azure-pipelines)
+  * [GitHub Actions](GitHub-Actions)
   * [Release pipelines](Release-pipelines)
   * [Release recommendations](Release-recommendations)
   * [Provision and test environments](Provision-test-environments)
