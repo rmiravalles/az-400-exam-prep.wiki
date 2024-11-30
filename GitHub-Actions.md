@@ -53,3 +53,68 @@ on:
   release:
     types: [published]
 ```
+
+### External events
+
+External events are triggered by external actions such as a repository dispatch event or a workflow run event.
+
+```yaml
+on:
+  repository_dispatch:
+    types: [my-event-type]
+  workflow_run:
+    workflows: ["my-workflow"]
+    types:
+      - completed
+```
+
+### Webhook events
+
+Webhook events are triggered by a webhook event.
+
+```yaml
+on:
+  webhook:
+    types: [pull_request]
+```
+
+## Jobs
+
+Jobs are implemented by the `jobs` keyword in the workflow file. Jobs are the units of work that are executed in a workflow. Each job runs on a separate runner. Steps in a job are executed on the same runner and share the same filesystem. By default, jobs run in parallel, but you can configure them to run sequentially.
+
+```yaml
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v2
+      - name: Build code
+        run: npm run build
+      - name: Test code
+        run: npm test
+```
+
+### Jobs with dependencies
+
+You can define jobs that depend on other jobs. Jobs with dependencies run after the jobs that they depend on have completed successfully.
+
+```yaml
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v2
+      - name: Build code
+        run: npm run build
+
+  test:
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v2
+      - name: Test code
+        run: npm test
+```
