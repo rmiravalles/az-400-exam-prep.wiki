@@ -6,6 +6,8 @@ Blue-green deployment is a technique that reduces downtime and risk by running t
 
 When you are ready to deploy a new version of your software, you deploy it to the environment that is not live. For example, if Blue is live, you deploy the new version to Green. Once the new version of the software is deployed to Green and you have tested it, you can switch the router to make Green live. This way, you can deploy new versions of your software with zero downtime.
 
+![Blue-green deployment](https://learn.microsoft.com/en-us/training/wwl-azure/implement-blue-green-deployment-feature-toggles/media/blue-green-new-58f05eb7.png)
+
 ### Advantages of blue-green deployment
 
 - **Zero downtime**: Blue-green deployment ensures that there is no downtime during the deployment process. You can deploy new versions of your software without affecting the availability of your application.
@@ -28,6 +30,8 @@ When you are ready to deploy a new version of your software, you deploy it to th
 ## Canary deployment
 
 Canary deployment is a technique that reduces risk by gradually rolling out a new version of your software to a small subset of users before making it available to the entire user base. The new version of the software is deployed to a small group of users, called the canary group, and monitored for issues. If the new version of the software performs well, it is gradually rolled out to more users until it is available to the entire user base.
+
+![Canary deployment](https://learn.microsoft.com/en-us/training/wwl-azure/implement-canary-releases-dark-launching/media/canary-release-47d754eb.png)
 
 ### Advantages of canary deployment
 
