@@ -1,4 +1,6 @@
-# Common branch workflows in Git
+# Branch strategies and workflows
+
+## Common branch workflows in Git
 
 - **Centralized Workflow**: A single branch is used for development, typically the `main` branch. Developers work directly on this branch, committing changes and pushing them to the central repository. This workflow is simple and easy to understand, but it can lead to conflicts and issues when multiple developers are working on the same branch.
 - **Feature Branch Workflow**: Each feature or bug fix is developed on its own branch, separate from the `main` branch. Developers create a new branch for each feature, work on the feature in isolation, and then merge the branch back into the `main` branch when the feature is complete. This workflow allows developers to work on multiple features simultaneously without conflicts.
@@ -11,18 +13,27 @@
 
 Each of these workflows has its own advantages and disadvantages, and the best workflow for a team will depend on factors such as team size, project complexity, release frequency, and collaboration requirements. It is important to choose a workflow that fits the team's needs and helps streamline the development process.
 
-# Git branch model for continuous delivery
+## Git branch model for continuous delivery
 
 - **Main branch**: The `main` branch contains the stable codebase that is ready for production releases. Changes are merged into the `main` branch only when they are complete and have been tested thoroughly. The `main` branch should always be in a deployable state, and releases are created from this branch.
 - **Develop branch**: The `develop` branch is used for ongoing development and integration of new features. Developers create feature branches from the `develop` branch, work on the feature in isolation, and then merge the changes back into `develop` when the feature is complete. The `develop` branch should always be in a stable state, and changes are tested thoroughly before being merged into this branch.
 - **Feature branches**: Feature branches are created from the `develop` branch for individual features or bug fixes. Developers work on the feature branch, commit changes, and push the branch to the central repository. Once the feature is complete, the changes are merged back into the `develop` branch. Feature branches should be short-lived and focused on a specific task or feature.
 - **Release branches**: Release branches are created from the `develop` branch when preparing for a new release. The release branch is used to stabilize the codebase, fix any bugs, and prepare for the release. Once the release is ready, the changes are merged into `main` for production releases, and into `develop` to incorporate any bug fixes or changes back into the ongoing development branch.
 
-# Branch merging restrictions
+## Merging strategies in Git
+
+- **Fast-forward merge**: In a fast-forward merge, the changes in the source branch can be applied directly to the target branch without creating a new merge commit. This strategy is used when the source branch can be merged cleanly into the target branch, and the commit history remains linear.
+- **Recursive merge**: In a recursive merge, a new merge commit is created to combine the changes from the source branch and the target branch. This strategy is used when the changes in the source branch cannot be applied directly to the target branch, and a new commit is needed to resolve conflicts or combine the changes.
+- **Squash merge**: In a squash merge, the changes in the source branch are combined into a single commit before being merged into the target branch. This strategy is used to create a clean commit history and simplify the commit log by grouping related changes into a single commit.
+- **Rebase and merge**: In a rebase and merge, the changes in the source branch are rebased onto the target branch before being merged. This strategy is used to maintain a clean commit history and incorporate changes from the target branch into the source branch before merging.
+- **Merge commit**: In a merge commit, a new commit is created to combine the changes from the source branch and the target branch. This strategy is used when the changes in the source branch cannot be applied directly to the target branch, and a new commit is needed to resolve conflicts or combine the changes.
+- **Semi-linear merge**: In a semi-linear merge, a new merge commit is created to combine the changes from the source branch and the target branch, but the commit history is kept linear by rebasing the source branch onto the target branch before merging. This strategy is used to maintain a clean commit history and incorporate changes from the target branch into the source branch before merging.
+
+## Branch merging restrictions
 
 Branch merging restrictions can help enforce code quality and prevent issues in the codebase. They help organizations enforce code reviews, validate successful completion of automated tests, and prevent force pushes to designated branches.
 
-## Branch merging restrictions in Azure Repos
+### Branch merging restrictions in Azure Repos
 
 Azure Repos provides several options for branch merging restrictions, including:
 
