@@ -26,6 +26,7 @@
   * [Release pipelines](Release-pipelines)
   * [Release recommendations](Release-recommendations)
   * [Provision and test environments](Provision-test-environments)
+  * [Introduction to ARM templates](ARM-templates)
 * Develop a security and compliance plan
 * Implement an instrumentation strategy
   * [Continuous monitoring](Continuous-monitoring)
