@@ -38,7 +38,7 @@ Complexity metrics are quantitative measures that can help you identify areas of
 - **Maintainability index**: Combines various code metrics to provide an overall measure of code maintainability.
 - **Code churn**: Measures the frequency of changes to a code file over time.
 - **Code coverage**: Measures the percentage of code that is executed by automated tests.
-- **Code duplication**: Measures the amount of duplicated code in a codebase.
+- **Code duplication**: Also known as *repetitive code blocks* or *copy-paste programming*, measures the amount of duplicated code in a codebase.
 - **Code smells**: Identifies common patterns or anti-patterns that indicate potential issues in the code.
 
 By analyzing these metrics, you can identify areas of code that may be overly complex, difficult to maintain, or lacking in test coverage, all of which can contribute to technical debt.

@@ -58,3 +58,26 @@ To connect Azure Boards with GitHub, you need to:
 5. Use Azure Boards to plan and track work, and visualize the relationship between code changes and work items.
 6. To authenticate with GitHub, you need to create a GitHub personal access token and use it to connect Azure Boards with GitHub.
 7. Alternatively, you can use your GitHub account to authenticate with Azure Boards and authorize the connection between the two services.
+
+## Azure Boards Widgets
+
+Azure Boards provides a set of widgets that you can add to your Azure DevOps dashboard to visualize and track your work items, backlogs, sprints, and queries. You can customize your dashboard with widgets that show burndown charts, sprint progress, work item counts, and other key metrics to help you monitor the progress of your team.
+
+### Out of the box widgets
+
+Azure Boards provides several out-of-the-box widgets that you can add to your dashboard:
+
+- **Assigned to me**: Shows work items that are assigned to you.
+- **Burndown chart**: Visualizes the progress of work items in a sprint.
+- **Burnup chart**: Visualizes the progress of completed work items in a sprint.
+- **Chart for work items**: Shows the count of work items by type, state, or other criteria.
+- **Cumulative flow diagram**: Visualizes the flow of work items through different states.
+- **Cycle time and lead time**: Shows the average time it takes to complete work items.
+- **New work item**: Enables you to create new work items directly from the dashboard.
+- **Query results**: Shows the results of a saved query.
+- **Query tile**: Shows the count of work items that match a specific query.
+- **Sprint burndown**: Visualizes the progress of work items in a sprint.
+- **Sprint capacity**: Shows the capacity of team members in a sprint.
+- **Sprint overview**: Provides an overview of work items in a sprint.
+- **Velocity chart**: Visualizes the velocity of completed work items in a sprint.
+- **Work links**: Shows the links between work items and other artifacts.
