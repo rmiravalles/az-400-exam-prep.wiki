@@ -8,6 +8,7 @@
   * [Introduction to the application lifecycle](Application-lifecycle)
 * Design and implement processes and communications
   * [Azure Boards](Azure-Boards)
+  * [Azure DevOps default processes and process templates](Azure-DevOps-processes)
   * [GitHub Projects](GitHub-Projects)
   * [GitHub Discussions](GitHub-Discussions)
 * Design and implement a source control strategy
