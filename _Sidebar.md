@@ -21,6 +21,7 @@
 * Design and implement build and release pipelines
   * [Introduction to pipelines in DevOps](Introduction-to-pipelines-in-DevOps)
   * [Azure Pipelines key terms](Azure-pipelines-key-terms)
+  * [Azure Artifacts](Azure-Artifacts)
   * [Integrate GitHub Repos with Azure Pipelines](Integrate-github-repos-azure-pipelines)
   * [Deployment strategies](Deployment-strategies)
   * [GitHub Actions](GitHub-Actions)
