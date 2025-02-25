@@ -31,5 +31,6 @@
   * [Introduction to ARM templates](ARM-templates)
   * [Versioning Strategies](Versioning-strategies)
 * Develop a security and compliance plan
+  * [Deployment gates](Deployment-gates)
 * Implement an instrumentation strategy
   * [Continuous monitoring](Continuous-monitoring)
