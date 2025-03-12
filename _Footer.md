@@ -1,2 +1,2 @@
 AZ-400 exam preparation Wiki pages
-Updated on 04/03/2025
+Updated on 12/03/2025
