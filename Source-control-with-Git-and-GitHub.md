@@ -47,6 +47,10 @@ Git hook events include:
 - **post-receive**: This hook is run after a receive operation is performed. It can be used to update references, send notifications, or perform other tasks after receiving changes.
 - **post-update**: This hook is run after a reference is updated. It can be used to update references, send notifications, or perform other tasks after references are updated.
 
+## Git LFS
+
+Git LFS (Large File Storage) is an extension of Git that allows developers to manage large files in Git repositories. Git LFS replaces large files with text pointers in the Git repository, while storing the actual file content in a separate storage system. This allows developers to work with large files in Git repositories without affecting performance or consuming excessive disk space.
+
 ## GitHub
 
 GitHub is a web-based platform that uses Git for source control. It is a place where developers can store their code and collaborate with others. GitHub is widely used in the software development community and is a valuable tool for managing and sharing code.
