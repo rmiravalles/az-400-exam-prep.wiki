@@ -26,7 +26,7 @@ Azure Artifacts supports role-based access control, which allows you to control 
 
 ### Available roles in Azure Artifacts
 
-- Reader: Can list and restore packages from the feed
-- Collaborator: Can save packages from upstream sources to the feed
-- Contributor: Can push and unlist  packages in the feed
-- Owner: Can perform all actions, including managing feed settings and permissions
+- **Reader**: Can list, download, install and restore packages from the feed
+- **Collaborator**: Can save packages from upstream sources to the feed
+- **Contributor**: Can push and unlist  packages in the feed
+- **Owner**: Can perform all actions, including managing feed settings and permissions
